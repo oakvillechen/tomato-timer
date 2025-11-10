@@ -1,0 +1,28 @@
+@import url('https://fonts.cdnfonts.com/css/dseg7-classic');
+
+.circular-timer {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  margin: 20px auto;
+}
+
+.progress-ring {
+  transform: rotate(-90deg);
+}
+
+.progress-ring__circle {
+  transition: stroke-dashoffset 0.35s;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+.time-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'DSEG7 Classic', sans-serif;
+  font-size: 4rem;
+  color: #343a40;
+}
