@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tomato-timer/static/css/main.4a12babb.css",
+    "main.js": "/tomato-timer/static/js/main.c910aeda.js",
+    "static/js/453.315ca003.chunk.js": "/tomato-timer/static/js/453.315ca003.chunk.js",
+    "index.html": "/tomato-timer/index.html",
+    "main.4a12babb.css.map": "/tomato-timer/static/css/main.4a12babb.css.map",
+    "main.c910aeda.js.map": "/tomato-timer/static/js/main.c910aeda.js.map",
+    "453.315ca003.chunk.js.map": "/tomato-timer/static/js/453.315ca003.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4a12babb.css",
+    "static/js/main.c910aeda.js"
+  ]
+}
